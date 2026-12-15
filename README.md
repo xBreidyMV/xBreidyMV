@@ -73,7 +73,7 @@ Simula latencia y errores HTTP y presenta los resultados en un dashboard.
 
 [![Explorar ForgeBox](https://img.shields.io/badge/Explorar_ForgeBox-181717?style=for-the-badge&logo=github)](https://github.com/xBreidyMV/ForgeBox)
 
-### 🧵 Patchwork
+### 🧵 [Patchwork](https://github.com/xBreidyMV/Patchwork)
 
 **Una idea para conservar el contexto técnico del desarrollo de software**
 
